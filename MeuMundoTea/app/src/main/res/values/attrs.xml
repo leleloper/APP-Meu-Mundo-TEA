@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorBotaoBiblioteca" format="color" />
+    <attr name="colorBotaoFuncionalidades" format="color" />
+    <attr name="colorBotaoSaude" format="color" />
+    <attr name="colorBotaoSensorial" format="color" />
+    <attr name="wallpaperApp" format="reference" />
+</resources>

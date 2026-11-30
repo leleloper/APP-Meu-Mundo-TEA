@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/windowBackground">
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="wrap_content"
+        android:layout_height="150dp"
+        android:background="?attr/colorPrimary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="42dp"
+        android:layout_height="47dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="72dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/view"
+        app:layout_constraintEnd_toEndOf="@+id/view"
+        app:layout_constraintStart_toEndOf="@+id/imageView3"
+        app:layout_constraintTop_toTopOf="@+id/view"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/iconshome" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="1250dp"
+        android:layout_height="780dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view"
+        app:srcCompat="?attr/wallpaperApp" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginStart="56dp"
+        android:layout_marginEnd="56dp"
+        android:layout_marginBottom="680dp"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView2"
+        app:layout_constraintEnd_toEndOf="@+id/view"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/view"
+        app:srcCompat="@drawable/meumundo" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="42dp"
+        android:layout_height="47dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="72dp"
+        android:layout_marginEnd="297dp"
+        android:layout_marginBottom="31dp"
+        app:layout_constraintBottom_toBottomOf="@+id/view"
+        app:layout_constraintEnd_toEndOf="@+id/imageView3"
+        app:layout_constraintStart_toStartOf="@+id/view"
+        app:layout_constraintTop_toTopOf="@+id/view"
+        app:srcCompat="@drawable/iconback" />
+
+    <!-- Área de Texto com Rolagem, Fundo Azul Bebê Transparente e Letra Preta -->
+    <ScrollView
+        android:id="@+id/scrollViewText"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="20dp"
+        android:background="@android:color/transparent"
+        android:scrollbars="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view">
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_text_background"
+            android:fontFamily="@font/fredoka_one"
+            android:lineSpacingExtra="4dp"
+            android:padding="12dp"
+            android:text="Como lidar com pessoas autistas: guia prático para crianças e adultos\n\nAprender a apoiar uma pessoa autista começa com uma ideia simples: cada pessoa é diferente. Algumas se comunicam pela fala, outras utilizam gestos, figuras ou dispositivos. Algumas precisam de bastante ajuda nas atividades diárias, enquanto outras são independentes em muitas áreas. O objetivo não é mudar quem a pessoa é, mas ajudá-la a se comunicar, sentir-se segura, desenvolver autonomia e participar do cotidiano com mais conforto.\n\nPasso 1: Conheça a pessoa antes de escolher uma estratégia\nObserve suas preferências, necessidades, interesses e dificuldades.\n• Descubra quais situações provocam desconforto.\n• Pergunte como ela prefere receber ajuda, quando conseguir responder.\n• Respeite seus limites e suas formas de comunicação.\n• Não presuma que todas as pessoas autistas apresentam as mesmas características.\nDica: pergunte à própria pessoa como você pode ajudá-la, em vez de decidir tudo por ela.\n\nPasso 2: Comunique-se de maneira clara\nPrefira frases diretas, instruções objetivas e explicações concretas. Em vez de dizer “se comporte direito”, explique exatamente o que você espera: “vamos falar mais baixo nesta sala”.\n• Dê uma instrução por vez, se necessário.\n• Aguarde tempo suficiente para a pessoa responder.\n• Evite ironias ou mensagens ambíguas quando perceber que elas dificultam a compreensão.\n• Não exija contato visual para demonstrar que a pessoa está prestando atenção.\nExemplo: se uma criança precisa guardar os brinquedos, diga “coloque os carrinhos nesta caixa” em vez de dar várias instruções ao mesmo tempo.\n\nPasso 3: Utilize recursos visuais\nImagens, listas, calendários e agendas podem facilitar a compreensão das atividades.\n• Use uma sequência visual para organizar a rotina.\n• Mostre as etapas de uma tarefa.\n• Avise sobre mudanças sempre que possível.\n• Utilize cartões com palavras como “ajuda”, “pausa”, “sim” e “não”, se forem úteis para a pessoa.\nEsses recursos podem beneficiar crianças e adultos, desde que sejam adaptados às necessidades individuais.\n\nPasso 4: Respeite as necessidades sensoriais\nSons altos, luzes fortes, cheiros, texturas e ambientes movimentados podem causar desconforto em algumas pessoas autistas. Para ajudar:\n• Diminua ruídos e estímulos desnecessários.\n• Ofereça um local tranquilo para descansar.\n• Permita o uso de protetores auditivos quando apropriado.\n• Respeite sensibilidades relacionadas a roupas, alimentos e contato físico.\n• Observe quais ambientes favorecem o conforto e a participação.\nImportante: não force a pessoa a permanecer em uma situação dolorosa ou excessivamente desconfortável apenas para que se acostume.\n\nPasso 5: Saiba como agir durante uma crise\nUma crise de desregulação pode estar relacionada à sobrecarga sensorial, à frustração, à dificuldade de comunicação ou a outros fatores.\nDurante o episódio:\n1. Mantenha a calma e fale pouco.\n2. Reduza ruídos, luzes e outras fontes de estímulo, quando possível.\n3. Evite discutir, ameaçar ou exigir explicações imediatas.\n4. Dê espaço e respeite a necessidade de afastamento.\n5. Preserve a segurança da pessoa e de quem está ao redor.\n6. Aguarde a recuperação antes de conversar sobre o ocorrido.\nDepois, procure compreender o que aconteceu e como prevenir novas situações de sofrimento. Se o comportamento mudar repentinamente, investigue também possíveis causas físicas, como dor ou doença.\n\nPasso 6: Ajude crianças autistas a aprender brincando\nA brincadeira pode favorecer a comunicação, a interação e a aprendizagem.\n• Participe das atividades de que a criança gosta.\n• Ofereça escolhas entre brinquedos e brincadeiras.\n• Incentive a comunicação sem exigir respostas perfeitas.\n• Respeite o tempo e o interesse da criança.\n• Ensine habilidades cotidianas em pequenas etapas.\n• Trabalhe em parceria com a família e a escola.\nNão é necessário transformar toda brincadeira em uma atividade terapêutica. Brincar também deve ser uma oportunidade de prazer e exploração.\n\nPasso 7: Apoie a autonomia de adolescentes e adultos\nA autonomia pode ser desenvolvida gradualmente, respeitando as necessidades de cada pessoa. Algumas estratégias são:\n• Criar listas para organizar tarefas e compromissos.\n• Utilizar lembretes no celular ou em uma agenda.\n• Dividir atividades complexas em etapas menores.\n• Ensinar habilidades domésticas e de autocuidado conforme as necessidades.\n• Oferecer instruções claras no trabalho ou nos estudos.\n• Respeitar as escolhas sobre amizades, lazer e relacionamentos.\nSer autônomo não significa fazer tudo sozinho. Utilizar recursos ou receber ajuda também pode fazer parte de uma vida independente.\n\nPasso 8: Incentive a comunicação, não apenas a fala\nNem toda pessoa autista utiliza a fala oral como principal forma de comunicação. Reconheça gestos, expressões, escrita, figuras e dispositivos de comunicação alternativa.\n• Ofereça meios acessíveis para fazer escolhas.\n• Respeite a comunicação de recusa.\n• Ensine formas de pedir ajuda e expressar desconforto.\n• Não condicione necessidades básicas à capacidade de falar.\nA prioridade é garantir que a pessoa consiga expressar o que deseja, sente e precisa.\n\nPasso 9: Evite atitudes que aumentam o sofrimento\nEvite:\n• Gritar, humilhar ou ameaçar.\n• Forçar contato visual.\n• Punir movimentos repetitivos que não oferecem risco.\n• Interpretar toda recusa como desobediência.\n• Comparar a pessoa com outras crianças ou adultos.\n• Exigir independência sem oferecer os apoios necessários.\n• Utilizar tratamentos que prometem cura sem evidências científicas adequadas.\nEm vez de tentar eliminar um comportamento automaticamente, procure entender sua função e identificar uma resposta mais segura e útil.\n\nPasso 10: Trabalhe em parceria com profissionais e familiares\nQuando houver necessidade de apoio especializado, a atuação conjunta pode ajudar a estabelecer objetivos coerentes. Dependendo das necessidades, podem participar profissionais de psicologia, fonoaudiologia, terapia ocupacional, medicina, educação e outras áreas. Compartilhe observações relevantes, acompanhe os resultados e reavalie as estratégias quando elas não estiverem funcionando. A pessoa autista deve participar das decisões sempre que possível, de acordo com sua forma de comunicação e suas necessidades de apoio.\n\nDicas finais\n• Seja paciente, mas não infantilize adultos autistas.\n• Respeite as diferenças individuais.\n• Ofereça previsibilidade sem tornar a rotina desnecessariamente rígida.\n• Valorize interesses, habilidades e conquistas.\n• Lembre-se de que comportamentos podem comunicar necessidades.\n• Priorize segurança, dignidade, comunicação e qualidade de vida.\nA regra mais importante: não existe uma única maneira de lidar com o autismo. A melhor estratégia é aquela que respeita a pessoa, atende às suas necessidades e melhora sua participação no cotidiano.\n\nReferências para saber mais\n• National Institute for Health and Care Excellence (NICE). Autism spectrum disorder in under 19s: support and management. https://www.nice.org.uk/guidance/cg170\n• National Institute for Health and Care Excellence (NICE). Autism spectrum disorder in adults: diagnosis and management. https://www.nice.org.uk/guidance/cg142\n• Organização Mundial da Saúde (OMS). Caregiver skills training for families of children with developmental delays or disabilities. https://www.who.int/publications/i/item/9789240048836"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

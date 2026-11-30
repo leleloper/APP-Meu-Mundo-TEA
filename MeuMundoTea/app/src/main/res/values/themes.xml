@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MeuMundoTea" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+
+        <!-- Wallpaper Padrão -->
+        <item name="wallpaperApp">@drawable/wallpaper</item>
+
+        <!-- Splash Screen para Android 12+ -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">?attr/colorPrimary</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/meumundo</item>
+
+        <!-- Cores dos Botões no Modo Normal -->
+        <item name="colorBotaoBiblioteca">#00AEEF</item>
+        <item name="colorBotaoFuncionalidades">#98DFAF</item>
+        <item name="colorBotaoSaude">#FDD835</item>
+        <item name="colorBotaoSensorial">#D50000</item>
+    </style>
+
+    <style name="Theme.MeuMundoTea" parent="Base.Theme.MeuMundoTea" />
+
+    <!-- Tema para o Modo Sensorial -->
+    <style name="Theme.MeuMundoTea.Sensorial" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#AEC6CF</item>
+        <item name="android:windowBackground">#F5F5F5</item>
+
+        <!-- Wallpaper Sensorial Atualizado -->
+        <item name="wallpaperApp">@drawable/newwallpaper</item>
+
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">#AEC6CF</item>
+
+        <!-- Versões Pálidas dos Botões -->
+        <item name="colorBotaoBiblioteca">#B3E5FC</item>
+        <item name="colorBotaoFuncionalidades">#C8E6C9</item>
+        <item name="colorBotaoSaude">#FFF9C4</item>
+        <item name="colorBotaoSensorial">#FFCDD2</item>
+    </style>
+</resources>

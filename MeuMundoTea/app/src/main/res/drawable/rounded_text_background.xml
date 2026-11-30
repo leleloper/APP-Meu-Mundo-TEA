@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cor Azul Bebê com transparência (D9 no início = ~85% de opacidade) -->
+    <solid android:color="#D9B3E5FC"/>
+    <corners android:radius="16dp"/>
+    <padding
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp" />
+</shape>
